@@ -44,8 +44,8 @@ There are indications in the silkscreen to identify the VCC_TTL and GND pins.
 
 This project includes files suitable for production with **[JLCPCB](https://jlcpcb.com/)**:
 
-- [usb_uart_1V8_bom_top.csv](usb_uart_1V8_bom_top.csv) and [usb_uart_1V8_bom_bot.csv](usb_uart_1V8_bom_bot.csv): Bill of materials, with fields compatible with JLCPCB's parts selection tool (only **top** side populated)
-- [usb_uart_1V8_cpl_top.csv](usb_uart_1V8_cpl_top.csv) and [usb_uart_1V8_cpl_bot.csv](usb_uart_1V8_cpl_bot.csv): Pick-and-place files (only **top** side contains components)
+- [usb_uart_1V8_bom_top.csv](usb_uart_1V8/production/usb_uart_1V8_bom_top.csv) and [usb_uart_1V8_bom_bot.csv](usb_uart_1V8/production/usb_uart_1V8_bom_bot.csv): Bill of materials, with fields compatible with JLCPCB's parts selection tool (only **top** side populated)
+- [usb_uart_1V8_cpl_top.csv](usb_uart_1V8/production/usb_uart_1V8_cpl_top.csv) and [usb_uart_1V8_cpl_bot.csv](usb_uart_1V8/production/usb_uart_1V8_cpl_bot.csv): Pick-and-place files (only **top** side contains components)
 - All schematic symbols and footprints include **LCSC part numbers**, **JLC footprints** and assembly attributes
 
 ## Design Tools
@@ -54,9 +54,10 @@ This project was developed using **KiCad 9.0.1**.
 
 ## Repository Contents
 
-- KiCad design files are on he root dir of the repo
-- `usb_uart_1V8.pretty/`: local footprint library
-- `gerber/`: Production-ready Gerber + drill files, packed in [grb_usb_uart_1V8.zip](gerber/grb_usb_uart_1V8.zip)
+- `usb_uart_1V8/`: KiCad project (schematic, PCB, local symbol library)
+- `usb_uart_1V8/usb_uart_1V8.pretty/`: local footprint library
+- `usb_uart_1V8/production/`: production files (BOM, CPL, netlist)
+- `usb_uart_1V8/production/gerber/`: Production-ready Gerber + drill files, packed in [grb_usb_uart_1V8.zip](usb_uart_1V8/production/gerber/grb_usb_uart_1V8.zip)
 
 ## Rendering
 

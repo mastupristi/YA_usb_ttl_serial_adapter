@@ -1,5 +1,22 @@
-_autosave*
-usb_uart_1V8-backups
-*bak
-~*
+# KiCad
+*-backups/
+.history/
+fp-info-cache
+~*.lck
+*.kicad_prl
+_autosave-*
 \#auto_saved_files\#
+*.bak
+*-bak
+
+# Autorouter
+*.dsn
+*.ses
+
+# Python tools
+__pycache__/
+.pytest_cache/
+
+# Working notes of the author (status, decisions, scripts, proposals):
+# a separate private repository, not published
+/doc/dev/
