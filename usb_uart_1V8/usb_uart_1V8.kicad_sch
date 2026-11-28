@@ -4361,7 +4361,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 62.23) (xy 57.15 62.23)
+			(xy 53.34 62.23) (xy 57.15 62.23)
 		)
 		(stroke
 			(width 0)
@@ -8014,7 +8014,7 @@
 	)
 	(symbol
 		(lib_id "Device:FerriteBead")
-		(at 46.99 62.23 90)
+		(at 49.53 62.23 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8024,7 +8024,7 @@
 		(dnp no)
 		(uuid "885e69bd-cb92-413d-9266-b6f3f820eaf5")
 		(property "Reference" "FB1"
-			(at 46.9392 55.88 90)
+			(at 49.4792 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8034,7 +8034,7 @@
 			)
 		)
 		(property "Value" "GZ2012D601TF"
-			(at 47.625 58.42 90)
+			(at 50.165 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8044,7 +8044,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 46.99 64.008 90)
+			(at 49.53 64.008 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8055,7 +8055,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579709135115370496"
-			(at 46.99 62.23 0)
+			(at 49.53 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8066,7 +8066,7 @@
 			)
 		)
 		(property "Description" "300mΩ ±25% 600Ω@100MHz 0805 Ferrite Beads"
-			(at 46.99 62.23 0)
+			(at 49.53 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8077,7 +8077,7 @@
 			)
 		)
 		(property "JLCPCB Part#" "C1017"
-			(at 46.99 62.23 90)
+			(at 49.53 62.23 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8088,7 +8088,7 @@
 			)
 		)
 		(property "JLC" "0805"
-			(at 46.99 62.23 0)
+			(at 49.53 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8099,7 +8099,7 @@
 			)
 		)
 		(property "LCSC" "C1017"
-			(at 46.99 62.23 0)
+			(at 49.53 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10886,6 +10886,26 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 43.18 62.23) (xy 45.72 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da8e24df-4ede-4e18-8a86-7a6cc7918545")
+	)
+	(label "VBUS_CONN"
+		(at 45.72 62.23 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "207bde7c-da8b-41ca-8e59-3e7a3a67f3a9")
 	)
 	(sheet
 		(at 76.2 149.86)
