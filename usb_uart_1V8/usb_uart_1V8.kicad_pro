@@ -755,6 +755,10 @@
     [
       "11ae829c-89de-47df-a9c2-087f7d291e03",
       "usb_uart_1V8"
+    ],
+    [
+      "c506b3ad-92cc-4582-8f1d-38e7d77e7dfa",
+      "VREF select"
     ]
   ],
   "text_variables": {},
