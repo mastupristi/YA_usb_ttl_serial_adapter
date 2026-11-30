@@ -1,0 +1,6 @@
+(version 1)
+
+# U1 pin 4 (+3V3) is tied to C3 by a track; the pins beside it leave room for one thermal spoke only
+(rule "U1 pin 4 single spoke"
+	(constraint min_resolved_spokes 1)
+	(condition "A.memberOfFootprint('U1') && A.Pad_Number == '4'"))
