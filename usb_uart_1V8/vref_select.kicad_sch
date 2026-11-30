@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "VCC_TTL source select (VEXT window 1.6-5.6 V)")
-		(date "2026-11-28")
+		(date "2026-11-30")
 		(rev "2.2")
 		(company "Mastupristi Circuitry")
 		(comment 1 "Variant B: LM393 window detector + TPS2116 power mux")
@@ -919,6 +919,17 @@
 				)
 			)
 			(property "ki_keywords" "N-Channel Switching MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2029,7 +2040,7 @@
 	)
 	(text "VREF 0.620 V"
 		(exclude_from_sim no)
-		(at 40.64 106.68 0)
+		(at 79.375 95.885 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -2969,7 +2980,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 45.72 124.46 0)
+		(at 139.7 107.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2979,7 +2990,7 @@
 		(dnp no)
 		(uuid "0a972026-908d-4ac7-9fc6-761b317a529d")
 		(property "Reference" "C8"
-			(at 48.26 123.19 0)
+			(at 142.24 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2990,7 +3001,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 48.26 125.73 0)
+			(at 142.24 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3001,7 +3012,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 45.72 124.46 0)
+			(at 139.7 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3012,7 +3023,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 124.46 0)
+			(at 139.7 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3022,8 +3033,19 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 45.72 124.46 0)
+		(property "Description" "100nF 16V X7R ±10% 0402 MLCC"
+			(at 139.7 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "CL05B104KO5NNNC"
+			(at 139.7 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3034,7 +3056,7 @@
 			)
 		)
 		(property "LCSC" "C1525"
-			(at 45.72 124.46 0)
+			(at 139.7 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3191,7 +3213,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 100kΩ 0402 Chip Resistor"
+			(at 157.48 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "0402WGF1003TCE"
 			(at 157.48 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3283,7 +3316,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 220kΩ 0402 Chip Resistor"
+			(at 50.8 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "0402WGF2203TCE"
 			(at 50.8 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -3683,7 +3727,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 100kΩ 0402 Chip Resistor"
+			(at 260.35 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "0402WGF1003TCE"
 			(at 260.35 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -3775,7 +3830,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 1.5kΩ 0402 Chip Resistor"
+			(at 88.9 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "0402WGF1501TCE"
 			(at 88.9 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3814,7 +3880,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 60.96 116.84 0)
+		(at 154.94 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3824,7 +3890,7 @@
 		(dnp no)
 		(uuid "2d4fd7aa-fd2a-4741-852d-019209092106")
 		(property "Reference" "#PWR113"
-			(at 60.96 116.84 0)
+			(at 154.94 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3835,7 +3901,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 60.96 113.03 0)
+			(at 154.94 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3845,7 +3911,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 60.96 116.84 0)
+			(at 154.94 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3856,7 +3922,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 116.84 0)
+			(at 154.94 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3867,7 +3933,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 60.96 116.84 0)
+			(at 154.94 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3944,7 +4010,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Dual comparator, 2-36V, open collector, SOIC-8 (onsemi)"
+			(at 139.7 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "LM393DR2G"
 			(at 139.7 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -4001,7 +4078,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 45.72 120.65 0)
+		(at 139.7 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4011,7 +4088,7 @@
 		(dnp no)
 		(uuid "3b7d88ce-b8fd-4c24-9484-889f0cee29d7")
 		(property "Reference" "#PWR115"
-			(at 45.72 120.65 0)
+			(at 139.7 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4022,7 +4099,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 45.72 116.84 0)
+			(at 139.7 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4032,7 +4109,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 120.65 0)
+			(at 139.7 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4043,7 +4120,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 120.65 0)
+			(at 139.7 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4054,7 +4131,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 45.72 120.65 0)
+			(at 139.7 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4285,7 +4362,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "60V 115mA N-channel MOSFET SOT-23"
+			(at 172.72 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "2N7002"
 			(at 172.72 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -4380,7 +4468,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 49.9kΩ 0402 Chip Resistor"
+			(at 50.8 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "0402WGF4992TCE"
 			(at 50.8 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4472,7 +4571,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 18kΩ 0402 Chip Resistor"
+			(at 50.8 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "0402WGF1802TCE"
 			(at 50.8 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -4564,7 +4674,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "60V 115mA N-channel MOSFET SOT-23"
+			(at 172.72 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "2N7002"
 			(at 172.72 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4606,7 +4727,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 60.96 132.08 0)
+		(at 154.94 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4616,7 +4737,7 @@
 		(dnp no)
 		(uuid "7b986924-aa2f-4e6a-91f7-0ba4ccdc2411")
 		(property "Reference" "#PWR114"
-			(at 60.96 132.08 0)
+			(at 154.94 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4627,7 +4748,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 60.96 135.89 0)
+			(at 154.94 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4637,7 +4758,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 60.96 132.08 0)
+			(at 154.94 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4648,7 +4769,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 132.08 0)
+			(at 154.94 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4659,7 +4780,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 60.96 132.08 0)
+			(at 154.94 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4736,7 +4857,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 22kΩ 0402 Chip Resistor"
+			(at 50.8 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "0402WGF2202TCE"
 			(at 50.8 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4828,7 +4960,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 1MΩ 0402 Chip Resistor"
+			(at 195.58 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "0402WGF1004TCE"
 			(at 195.58 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -4920,7 +5063,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1.6-5.5V 2.5A low-IQ power mux, manual and priority switchover, SOT-583"
+			(at 228.6 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "TPS2116DRLR"
 			(at 228.6 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -4977,7 +5131,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 45.72 128.27 0)
+		(at 139.7 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4987,7 +5141,7 @@
 		(dnp no)
 		(uuid "a15797aa-b529-4416-b0b0-c7e1eaf6c21e")
 		(property "Reference" "#PWR116"
-			(at 45.72 128.27 0)
+			(at 139.7 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4998,7 +5152,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 45.72 132.08 0)
+			(at 139.7 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5008,7 +5162,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 128.27 0)
+			(at 139.7 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5019,7 +5173,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 128.27 0)
+			(at 139.7 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5030,7 +5184,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 45.72 128.27 0)
+			(at 139.7 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5261,7 +5415,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 3.3kΩ 0402 Chip Resistor"
+			(at 101.6 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "0402WGF3301TCE"
 			(at 101.6 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -5377,7 +5542,7 @@
 	)
 	(symbol
 		(lib_id "Comparator:LM393")
-		(at 63.5 124.46 0)
+		(at 157.48 107.95 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5387,7 +5552,7 @@
 		(dnp no)
 		(uuid "c407db3a-1d1b-4d67-8ec9-de0bc686b209")
 		(property "Reference" "U4"
-			(at 66.04 123.19 0)
+			(at 160.02 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5398,7 +5563,7 @@
 			)
 		)
 		(property "Value" "LM393"
-			(at 66.04 125.73 0)
+			(at 160.02 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5409,7 +5574,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 63.5 124.46 0)
+			(at 157.48 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5420,7 +5585,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 124.46 0)
+			(at 157.48 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5430,8 +5595,19 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 63.5 124.46 0)
+		(property "Description" "Dual comparator, 2-36V, open collector, SOIC-8 (onsemi)"
+			(at 157.48 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "LM393DR2G"
+			(at 157.48 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5442,7 +5618,7 @@
 			)
 		)
 		(property "LCSC" "C7955"
-			(at 63.5 124.46 0)
+			(at 157.48 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5540,7 +5716,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Dual comparator, 2-36V, open collector, SOIC-8 (onsemi)"
+			(at 139.7 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "LM393DR2G"
 			(at 139.7 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5650,7 +5837,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 49.9kΩ 0402 Chip Resistor"
+			(at 50.8 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "0402WGF4992TCE"
 			(at 50.8 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -5742,7 +5940,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Adjustable shunt reference 2.5V ±0.5%, SOT-23 (pinout 1=REF 2=K 3=A)"
+			(at 88.9 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "CJ431"
 			(at 88.9 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -5991,7 +6200,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 10kΩ 0402 Chip Resistor"
+			(at 101.6 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "0402WGF1002TCE"
 			(at 101.6 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -6083,7 +6303,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 100kΩ 0402 Chip Resistor"
+			(at 157.48 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "0402WGF1003TCE"
 			(at 157.48 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6173,7 +6404,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 1MΩ 0402 Chip Resistor"
+			(at 139.7 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "0402WGF1004TCE"
 			(at 139.7 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6263,7 +6505,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "62.5mW Thick Film Resistors 50V ±200ppm/℃ ±1% 10MΩ 0402 Chip Resistor"
+			(at 139.7 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "0402WGF1005TCE"
 			(at 139.7 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -6355,7 +6608,18 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "100nF 16V X7R ±10% 0402 MLCC"
+			(at 33.02 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "CL05B104KO5NNNC"
 			(at 33.02 43.18 0)
 			(hide yes)
 			(show_name no)

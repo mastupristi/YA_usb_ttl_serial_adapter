@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Usb/TTL 1.8V to 5V interface")
-		(date "2025-04-08")
-		(rev "2.1")
+		(date "2026-11-30")
+		(rev "2.2")
 		(company "Mastupristi Circuitry")
 	)
 	(lib_symbols
@@ -976,7 +976,7 @@
 							)
 						)
 					)
-					(number "S1"
+					(number "SH"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1668,6 +1668,28 @@
 				)
 			)
 			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "NPN"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=B 2=E 3=C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3837,6 +3859,12 @@
 		(uuid "65a2a29f-61b2-4193-bcd2-c2875a71b044")
 	)
 	(junction
+		(at 226.06 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6946a5f2-2b77-440c-bf89-c425dd1d5ece")
+	)
+	(junction
 		(at 254 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3871,6 +3899,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b6aaba5a-0c3c-4c4b-89c4-909238e43656")
+	)
+	(junction
+		(at 200.66 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c19f7480-cdb1-4907-b908-ae5a9cb43dc9")
 	)
 	(junction
 		(at 162.56 99.06)
@@ -4264,16 +4298,6 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 109.22) (xy 219.71 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f112bc0-6b94-4705-97c9-581f46c318b0")
-	)
-	(wire
-		(pts
 			(xy 219.71 82.55) (xy 219.71 86.36)
 		)
 		(stroke
@@ -4281,6 +4305,16 @@
 			(type default)
 		)
 		(uuid "40ddbfb8-e124-4576-89b3-f1934d9a911c")
+	)
+	(wire
+		(pts
+			(xy 226.06 118.11) (xy 226.06 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "410864cb-cedb-4073-94a1-5eae7840394c")
 	)
 	(wire
 		(pts
@@ -4311,6 +4345,16 @@
 			(type default)
 		)
 		(uuid "46e0448b-1d05-40f4-a519-9ac8729cd2cf")
+	)
+	(wire
+		(pts
+			(xy 200.66 95.25) (xy 200.66 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47280a35-0e22-4fcc-b4eb-90407a85bea0")
 	)
 	(wire
 		(pts
@@ -4484,6 +4528,16 @@
 	)
 	(wire
 		(pts
+			(xy 212.09 95.25) (xy 212.09 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79fb6f43-046b-44fe-821e-42026e413ccf")
+	)
+	(wire
+		(pts
 			(xy 22.86 25.4) (xy 22.86 29.21)
 		)
 		(stroke
@@ -4574,6 +4628,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 120.65) (xy 232.41 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94345c19-f5db-4ff9-b2c6-dcc7eac0a748")
+	)
+	(wire
+		(pts
 			(xy 20.32 104.14) (xy 20.32 100.33)
 		)
 		(stroke
@@ -4601,6 +4665,16 @@
 			(type default)
 		)
 		(uuid "9cd3ad03-4e11-45bb-84a1-7a269b94e5d8")
+	)
+	(wire
+		(pts
+			(xy 212.09 95.25) (xy 200.66 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f90dcb1-48ca-4cc5-ad8f-6d734c4a1a24")
 	)
 	(wire
 		(pts
@@ -4684,7 +4758,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 106.68) (xy 200.66 97.79)
+			(xy 200.66 106.68) (xy 200.66 95.25)
 		)
 		(stroke
 			(width 0)
@@ -4924,6 +4998,16 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 62.23) (xy 45.72 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da8e24df-4ede-4e18-8a86-7a6cc7918545")
+	)
+	(wire
+		(pts
 			(xy 255.27 76.2) (xy 255.27 82.55)
 		)
 		(stroke
@@ -5024,7 +5108,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 118.11) (xy 219.71 119.38)
+			(xy 212.09 105.41) (xy 212.09 106.68)
 		)
 		(stroke
 			(width 0)
@@ -5044,7 +5128,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 120.65) (xy 205.74 120.65)
+			(xy 194.31 120.65) (xy 226.06 120.65)
 		)
 		(stroke
 			(width 0)
@@ -5152,6 +5236,16 @@
 		)
 		(uuid "1e331968-ab82-4e78-918d-665e3855ad7f")
 	)
+	(label "VBUS_CONN"
+		(at 45.72 62.23 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "207bde7c-da8b-41ca-8e59-3e7a3a67f3a9")
+	)
 	(label "D+"
 		(at 50.8 80.01 0)
 		(effects
@@ -5181,6 +5275,16 @@
 			(justify right bottom)
 		)
 		(uuid "40ac3088-dc33-408d-a153-852b8e497f19")
+	)
+	(label "RX"
+		(at 232.41 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4b13ae3e-1d92-4508-b0d5-7c251adab6f8")
 	)
 	(label "TXL"
 		(at 128.27 77.47 0)
@@ -6083,85 +6187,6 @@
 			(project "usb_uart_1V8"
 				(path "/11ae829c-89de-47df-a9c2-087f7d291e03"
 					(reference "#PWR022")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 219.71 109.22 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2aa6afdf-07ed-4386-a9b3-6014607d3f08")
-		(property "Reference" "#PWR019"
-			(at 219.71 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VCC_TTL"
-			(at 219.71 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 219.71 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.71 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 219.71 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f98b12cf-c103-409c-a6a6-f27c44bb198e")
-		)
-		(instances
-			(project "usb_uart_1V8"
-				(path "/11ae829c-89de-47df-a9c2-087f7d291e03"
-					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -7555,7 +7580,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 200.66 97.79 0)
+		(at 200.66 93.98 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -7566,7 +7591,7 @@
 		(dnp no)
 		(uuid "7f1c119a-f46e-4365-aaa3-bb617ef26267")
 		(property "Reference" "#PWR016"
-			(at 200.66 101.6 0)
+			(at 200.66 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7577,7 +7602,7 @@
 			)
 		)
 		(property "Value" "VCC_TTL"
-			(at 200.66 93.345 0)
+			(at 200.66 89.535 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7587,7 +7612,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 97.79 0)
+			(at 200.66 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7598,7 +7623,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 97.79 0)
+			(at 200.66 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7609,7 +7634,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 200.66 97.79 0)
+			(at 200.66 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8259,7 +8284,7 @@
 		(pin "A9"
 			(uuid "3f4ceb60-efe0-4fce-97cf-ecb8def89443")
 		)
-		(pin "S1"
+		(pin "SH"
 			(uuid "ba89b4c9-a451-4ec9-8389-efe9c38412b7")
 		)
 		(pin "A6"
@@ -8676,6 +8701,131 @@
 			(project "usb_uart_1V8"
 				(path "/11ae829c-89de-47df-a9c2-087f7d291e03"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 226.06 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a251ca99-406d-4166-9794-7532c0b04e1a")
+		(property "Reference" "R6"
+			(at 228.092 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 228.092 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 224.282 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 226.06 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 100kΩ 0402 Chip Resistor"
+			(at 226.06 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part#" "C25741"
+			(at 226.06 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "0402WGF1003TCE"
+			(at 226.06 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC" "0402"
+			(at 226.06 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 226.06 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "abb4c04b-1a27-45e3-bb39-6e6d7bdff540")
+		)
+		(pin "1"
+			(uuid "34b97f32-90dd-479f-8f76-29161dbbec5e")
+		)
+		(instances
+			(project "usb_uart_1V8"
+				(path "/11ae829c-89de-47df-a9c2-087f7d291e03"
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -9556,6 +9706,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VCC")
+		(at 226.06 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bf5d15cf-2011-467b-9c86-3dac30d7991e")
+		(property "Reference" "#PWR031"
+			(at 226.06 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC_TTL"
+			(at 226.06 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 226.06 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1b9496d6-0029-4010-a19c-befb772b5528")
+		)
+		(instances
+			(project "usb_uart_1V8"
+				(path "/11ae829c-89de-47df-a9c2-087f7d291e03"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 71.12 43.18 0)
 		(unit 1)
@@ -9671,7 +9899,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 219.71 119.38 0)
+		(at 212.09 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9682,7 +9910,7 @@
 		(fields_autoplaced yes)
 		(uuid "d6008347-6dda-4b3c-9b68-7117c3bac00a")
 		(property "Reference" "#PWR020"
-			(at 219.71 125.73 0)
+			(at 212.09 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9693,7 +9921,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 219.71 124.46 0)
+			(at 212.09 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9703,7 +9931,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 219.71 119.38 0)
+			(at 212.09 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9714,7 +9942,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 119.38 0)
+			(at 212.09 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9725,7 +9953,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 219.71 119.38 0)
+			(at 212.09 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9749,7 +9977,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 219.71 114.3 0)
+		(at 212.09 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9759,7 +9987,7 @@
 		(dnp no)
 		(uuid "d7e4f0a5-9c37-48d8-bcf6-bdf536496c0b")
 		(property "Reference" "C5"
-			(at 221.615 111.125 0)
+			(at 213.995 98.425 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9770,7 +9998,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 221.615 116.84 0)
+			(at 213.995 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9781,7 +10009,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 220.6752 118.11 0)
+			(at 213.0552 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9792,7 +10020,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707269996871680"
-			(at 219.71 114.3 0)
+			(at 212.09 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9803,7 +10031,7 @@
 			)
 		)
 		(property "Description" "CL05B104KO5NNNC"
-			(at 215.265 119.38 90)
+			(at 207.645 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9814,7 +10042,7 @@
 			)
 		)
 		(property "JLCPCB Part#" "C1525"
-			(at 219.71 114.3 0)
+			(at 212.09 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9825,7 +10053,7 @@
 			)
 		)
 		(property "JLC" "0402"
-			(at 219.71 114.3 0)
+			(at 212.09 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9836,7 +10064,7 @@
 			)
 		)
 		(property "LCSC" "C1525"
-			(at 219.71 114.3 0)
+			(at 212.09 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10709,26 +10937,6 @@
 				)
 			)
 		)
-	)
-	(wire
-		(pts
-			(xy 43.18 62.23) (xy 45.72 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da8e24df-4ede-4e18-8a86-7a6cc7918545")
-	)
-	(label "VBUS_CONN"
-		(at 45.72 62.23 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "207bde7c-da8b-41ca-8e59-3e7a3a67f3a9")
 	)
 	(sheet
 		(at 76.2 149.86)
