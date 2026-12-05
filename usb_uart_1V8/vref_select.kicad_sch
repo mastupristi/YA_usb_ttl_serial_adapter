@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "VCC_TTL source select (VEXT window 1.6-5.6 V)")
-		(date "2026-11-30")
-		(rev "2.2")
+		(date "2026-12-05")
+		(rev "3.0")
 		(company "Mastupristi Circuitry")
 		(comment 1 "Variant B: LM393 window detector + TPS2116 power mux")
 	)
