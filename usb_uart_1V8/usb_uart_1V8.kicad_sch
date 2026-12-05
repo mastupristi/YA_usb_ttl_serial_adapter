@@ -3750,7 +3750,7 @@
 		)
 		(uuid "3f9da316-6793-4775-ae51-8378fb03fd59")
 	)
-	(text "Vf ~1.8V\nI ~0.12mA"
+	(text "Vf ~1.8V\nI ~0.36mA"
 		(exclude_from_sim no)
 		(at 203.2 48.895 0)
 		(effects
@@ -5578,6 +5578,17 @@
 				)
 			)
 		)
+		(property "Field6" "CL05B104KO5NNNC"
+			(at 22.86 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC" "C1525"
 			(at 22.86 33.02 0)
 			(hide yes)
@@ -5760,6 +5771,17 @@
 			)
 		)
 		(property "JLC" "0402"
+			(at 133.35 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "CL05B104KO5NNNC"
 			(at 133.35 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -5973,6 +5995,17 @@
 				)
 			)
 		)
+		(property "Field6" "KT-0603R"
+			(at 219.71 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC" "C2286"
 			(at 219.71 55.88 0)
 			(hide yes)
@@ -6077,6 +6110,17 @@
 			)
 		)
 		(property "JLC" "0402"
+			(at 270.51 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "CL05B104KO5NNNC"
 			(at 270.51 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -6470,6 +6514,17 @@
 				)
 			)
 		)
+		(property "Field6" "0402WGF5101TCE"
+			(at 49.53 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC" "C25905"
 			(at 49.53 69.85 90)
 			(hide yes)
@@ -6741,6 +6796,17 @@
 			)
 		)
 		(property "JLC" "0603"
+			(at 139.7 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "KT-0603R"
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -7213,6 +7279,17 @@
 			)
 		)
 		(property "JLC" "VSSOP-8"
+			(at 182.88 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "NXU0202DCH"
 			(at 182.88 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -7756,6 +7833,17 @@
 				)
 			)
 		)
+		(property "Field6" "KT-0603R"
+			(at 52.07 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC" "C2286"
 			(at 52.07 121.92 0)
 			(hide yes)
@@ -7946,6 +8034,17 @@
 				)
 			)
 		)
+		(property "Field6" "GZ1608D601TF"
+			(at 49.53 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC" "C1002"
 			(at 49.53 62.23 0)
 			(hide yes)
@@ -8073,7 +8172,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "3k3"
 			(at 222.25 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8106,7 +8205,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 10kΩ 0402 Chip Resistor"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 3.3kΩ 0402 Chip Resistor"
 			(at 219.71 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -8117,7 +8216,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part#" "C25744"
+		(property "JLCPCB Part#" "C25890"
 			(at 219.71 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -8128,7 +8227,7 @@
 				)
 			)
 		)
-		(property "Field6" "0402WGF1002TCE"
+		(property "Field6" "0402WGF3301TCE"
 			(at 219.71 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -8150,7 +8249,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C25890"
 			(at 219.71 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -8243,6 +8342,17 @@
 		)
 		(property "JLC" "SMD"
 			(at 27.94 77.47 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "TYPE-C 16PIN 2MD(073)"
+			(at 27.94 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8389,6 +8499,17 @@
 		)
 		(property "JLC" "0402"
 			(at 49.53 67.31 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "0402WGF5101TCE"
+			(at 49.53 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8920,6 +9041,17 @@
 			)
 		)
 		(property "JLC" "0603"
+			(at 153.67 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "KT-0603R"
 			(at 153.67 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9871,6 +10003,17 @@
 				)
 			)
 		)
+		(property "Field6" "CL05B104KO5NNNC"
+			(at 71.12 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC" "C1525"
 			(at 71.12 43.18 0)
 			(hide yes)
@@ -10053,6 +10196,17 @@
 			)
 		)
 		(property "JLC" "0402"
+			(at 212.09 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "CL05B104KO5NNNC"
 			(at 212.09 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -10249,7 +10403,7 @@
 				)
 			)
 		)
-		(property "Field6" ""
+		(property "Field6" "MMBT3904"
 			(at 222.25 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -10380,6 +10534,17 @@
 			)
 		)
 		(property "JLC" "Plugin,P=2.54mm"
+			(at 262.89 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "PZ254V-11-04P"
 			(at 262.89 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -10705,6 +10870,17 @@
 			)
 		)
 		(property "JLC" "SSOP-28"
+			(at 104.14 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "FT232RNL-REEL"
 			(at 104.14 69.85 0)
 			(hide yes)
 			(show_name no)
