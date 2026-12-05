@@ -8,6 +8,8 @@ _autosave-*
 \#auto_saved_files\#
 *.bak
 *-bak
+*.rpt
+report.txt
 
 # Autorouter
 *.dsn
