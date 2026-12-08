@@ -48,6 +48,7 @@ One 1×4 pin header, 2.54 mm pitch (J2):
 
 - The silkscreen shows `1.8~5V` at pin 1 and `GND` at pin 4.
 - RX and TX are the signals of the adapter. Connect them crossed to the target.
+- J2 is not in the BOM: JLCPCB does not assemble it, solder it by hand.
 - If you do not connect pin 1, TX and RX operate at 3.3 V.
 - **Do not apply more than 5.5 V to pin 1.** There is no over-voltage protection: the absolute maximum of the power multiplexer is 6 V.
 
@@ -81,7 +82,7 @@ The files for JLCPCB are in [`usb_uart_1V8/production/`](usb_uart_1V8/production
 - [`positions.csv`](usb_uart_1V8/production/positions.csv): component positions for the assembly (top side only);
 - [`designators.csv`](usb_uart_1V8/production/designators.csv) and [`netlist.ipc`](usb_uart_1V8/production/netlist.ipc).
 
-Two layers, 1.6 mm. The files come from the [Fabrication Toolkit](https://github.com/bennymeg/Fabrication-Toolkit) plugin of KiCad. **Before you order, examine the stock and the class (Basic, Preferred, Extended) of each part on jlcpcb.com:** they change. Five part numbers are Extended: FT232RNL, NXU0202, TPS2116, USB-C receptacle and pin header ([doc/component-selection.en.md](doc/component-selection.en.md)).
+Two layers, 1.6 mm. The files come from the [Fabrication Toolkit](https://github.com/bennymeg/Fabrication-Toolkit) plugin of KiCad. **Before you order, examine the stock and the class (Basic, Preferred, Extended) of each part on jlcpcb.com:** they change. Four part numbers are Extended: FT232RNL, NXU0202, TPS2116 and USB-C receptacle ([doc/component-selection.en.md](doc/component-selection.en.md)).
 
 ## Documentation
 

@@ -1517,7 +1517,7 @@
 				(pins "1" "2" "3" "4")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -6399,6 +6399,19 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "270"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f23d79b4-019d-4bd9-a025-3740966dcd81")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SOT?5?3*")
 		(path "/c506b3ad-92cc-4582-8f1d-38e7d77e7dfa/8e686516-5ed8-4a4f-ae43-6e96047253a0")
 		(sheetname "/VREF select/")
@@ -8147,6 +8160,19 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "90"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20377789-c9e2-46e9-a799-0edb02d6f46f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/5c15727d-bfc9-4472-a330-3fefdb7bc3af")
 		(sheetname "/")
 		(sheetfile "usb_uart_1V8.kicad_sch")
@@ -8925,6 +8951,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Position Offset" "0,1.14"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "58ad18bc-483d-41b9-a597-b59be306a06e")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)

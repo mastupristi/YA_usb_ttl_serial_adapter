@@ -13,7 +13,7 @@ La scheda è per piccole serie, 5-20 pezzi, montate da JLCPCB (montaggio Economi
 
 Quindi la regola del progetto è: **un componente Basic o Preferred quando fa il lavoro; un Extended solo quando nessun componente senza costo di caricamento fa la stessa cosa.**
 
-Cinque codici sono Extended, e per loro non c'è un sostituto Basic o Preferred:
+Quattro codici montati da JLCPCB sono Extended, e per loro non c'è un sostituto Basic o Preferred:
 
 | Rif. | Componente | Perché Extended |
 |---|---|---|
@@ -21,9 +21,10 @@ Cinque codici sono Extended, e per loro non c'è un sostituto Basic o Preferred:
 | U2 | Nexperia NXU0202 | JLCPCB non ha traslatori a doppia alimentazione Basic o Preferred |
 | U3 | TI TPS2116 | commutatore di alimentazione, vedi sotto |
 | J1 | connettore USB-C SHOU HAN | connettore |
-| J2 | pin header 1×4 XFCN | connettore |
 
-Tutti gli altri componenti (resistenze, condensatori, LED, ferrite, transistor, LM393, CJ431) sono Basic o Preferred. Ogni scelta qui sotto risponde alla domanda "aggiunge un sesto componente Extended?".
+Il pin header J2 non è nella distinta base: è a foro passante e si salda a mano (JLCPCB lo farebbe pagare come montaggio a foro passante, oltre alla tassa Extended).
+
+Tutti gli altri componenti (resistenze, condensatori, LED, ferrite, transistor, LM393, CJ431) sono Basic o Preferred. Ogni scelta qui sotto risponde alla domanda "aggiunge un quinto componente Extended?".
 
 Prezzi, giacenze e classi cambiano. **Controllarli su jlcpcb.com prima di ogni ordine.** I costi in questo documento sono indicativi (prezzi JLCPCB di novembre-dicembre 2026).
 
@@ -153,7 +154,7 @@ Il CJ431 è l'unico riferimento di tensione senza costo di caricamento su JLCPCB
 | Rif. | Componente | LCSC | Classe |
 |---|---|---|---|
 | J1 | SHOU HAN TYPE-C 16PIN 2MD(073) | C2765186 | Extended |
-| J2 | XFCN PZ254V-11-04P, 1×4, 2,54 mm | C2691448 | Extended |
+| J2 | XFCN PZ254V-11-04P, 1×4, 2,54 mm | C2691448 | Extended, fuori dalla distinta: da saldare a mano |
 
 Il footprint di J1 è quello KiCad `USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal`. Pad, pioli e asole coincidono con il disegno del componente SHOU HAN. I pad dello schermo (SH) sono collegati a GND.
 

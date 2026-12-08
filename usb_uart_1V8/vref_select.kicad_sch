@@ -5096,6 +5096,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "270"
+			(at 228.6 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ce352d14-3e04-4298-aa3f-9a0d5bc1cdfd")
 		)

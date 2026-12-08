@@ -13,7 +13,7 @@ The board is for a small run, 5-20 boards, assembled by JLCPCB (Economic assembl
 
 Thus the rule of the design is: **a Basic or Preferred part when it does the job; an Extended part only when there is no no-fee part that does the same job.**
 
-Five part numbers are Extended, and there is no Basic or Preferred replacement for them:
+Four part numbers that JLCPCB assembles are Extended, and there is no Basic or Preferred replacement for them:
 
 | Ref | Part | Why Extended |
 |---|---|---|
@@ -21,9 +21,10 @@ Five part numbers are Extended, and there is no Basic or Preferred replacement f
 | U2 | Nexperia NXU0202 | JLCPCB has no Basic or Preferred dual-supply translator |
 | U3 | TI TPS2116 | power multiplexer, see below |
 | J1 | SHOU HAN USB-C receptacle | connector |
-| J2 | XFCN 1×4 pin header | connector |
 
-All the other parts (resistors, capacitors, LEDs, ferrite bead, transistors, LM393, CJ431) are Basic or Preferred. Each decision below is about the question "does this add a sixth Extended part?".
+The J2 pin header is not in the BOM: it is through-hole and you solder it by hand (JLCPCB would charge it as through-hole assembly, in addition to the Extended fee).
+
+All the other parts (resistors, capacitors, LEDs, ferrite bead, transistors, LM393, CJ431) are Basic or Preferred. Each decision below is about the question "does this add a fifth Extended part?".
 
 Prices, stock and class change. **Examine them on jlcpcb.com before each order.** The cost values in this document are approximate (JLCPCB prices of November-December 2026).
 
@@ -153,7 +154,7 @@ The CJ431 is the only voltage reference without a loading fee on JLCPCB. It need
 | Ref | Component | LCSC | Class |
 |---|---|---|---|
 | J1 | SHOU HAN TYPE-C 16PIN 2MD(073) | C2765186 | Extended |
-| J2 | XFCN PZ254V-11-04P, 1×4, 2.54 mm | C2691448 | Extended |
+| J2 | XFCN PZ254V-11-04P, 1×4, 2.54 mm | C2691448 | Extended, not in the BOM: solder by hand |
 
 The footprint of J1 is the KiCad `USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal`. The pads, the pegs and the slots agree with the drawing of the SHOU HAN part. The shield pads (SH) connect to GND.
 

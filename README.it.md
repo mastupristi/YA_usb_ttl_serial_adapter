@@ -48,6 +48,7 @@ Un pin header 1×4 passo 2,54 mm (J2):
 
 - La serigrafia mostra `1.8~5V` al pin 1 e `GND` al pin 4.
 - RX e TX sono i segnali dell'adattatore: vanno incrociati con quelli del target.
+- J2 non è nella distinta base: JLCPCB non lo monta, va saldato a mano.
 - Se il pin 1 non è collegato, TX e RX lavorano a 3,3 V.
 - **Non applicare più di 5,5 V al pin 1.** Non c'è protezione contro le sovratensioni: il massimo assoluto del commutatore è 6 V.
 
@@ -81,7 +82,7 @@ I file per JLCPCB sono in [`usb_uart_1V8/production/`](usb_uart_1V8/production/)
 - [`positions.csv`](usb_uart_1V8/production/positions.csv): posizioni dei componenti per il montaggio (solo lato superiore);
 - [`designators.csv`](usb_uart_1V8/production/designators.csv) e [`netlist.ipc`](usb_uart_1V8/production/netlist.ipc).
 
-Due strati, 1,6 mm. I file vengono dal plugin [Fabrication Toolkit](https://github.com/bennymeg/Fabrication-Toolkit) di KiCad. **Prima di ordinare, controllare su jlcpcb.com la giacenza e la classe (Basic, Preferred, Extended) di ogni componente:** cambiano. Cinque codici sono Extended: FT232RNL, NXU0202, TPS2116, connettore USB-C e pin header ([doc/component-selection.it.md](doc/component-selection.it.md)).
+Due strati, 1,6 mm. I file vengono dal plugin [Fabrication Toolkit](https://github.com/bennymeg/Fabrication-Toolkit) di KiCad. **Prima di ordinare, controllare su jlcpcb.com la giacenza e la classe (Basic, Preferred, Extended) di ogni componente:** cambiano. Quattro codici sono Extended: FT232RNL, NXU0202, TPS2116 e connettore USB-C ([doc/component-selection.it.md](doc/component-selection.it.md)).
 
 ## Documentazione
 
