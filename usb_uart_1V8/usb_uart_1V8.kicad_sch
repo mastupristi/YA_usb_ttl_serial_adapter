@@ -2690,7 +2690,7 @@
 					)
 				)
 			)
-			(property "JLCPCB Part#" "C5246810"
+			(property "JLCPCB Part#" "C6950348"
 				(at 0 -43.18 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10858,7 +10858,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part#" "C5246810"
+		(property "JLCPCB Part#" "C6950348"
 			(at 104.14 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -10880,7 +10880,7 @@
 				)
 			)
 		)
-		(property "Field6" "FT232RNL-REEL"
+		(property "Field6" "FT232RNL-TUBE"
 			(at 104.14 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -10891,7 +10891,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5246810"
+		(property "LCSC" "C6950348"
 			(at 104.14 69.85 0)
 			(hide yes)
 			(show_name no)

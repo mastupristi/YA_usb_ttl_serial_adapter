@@ -31,9 +31,12 @@ Prezzi, giacenze e classi cambiano. **Controllarli su jlcpcb.com prima di ogni o
 
 | Componente | LCSC | Package | Classe |
 |---|---|---|---|
-| **FTDI FT232RNL-REEL (usato)** | C5246810 | SSOP-28 | Extended |
+| **FTDI FT232RNL-TUBE (usato)** | C6950348 | SSOP-28 | Extended |
+| FTDI FT232RNL-REEL | C5246810 | SSOP-28 | Extended |
 
-Il FT232RNL è una versione attuale della famiglia FT232R, nello stesso package SSOP-28 del FT232RL. È il componente più caro della scheda (circa 6-7 USD) e la sua giacenza su JLCPCB a volte è bassa. L'autore lo tiene per scelta: controllare la giacenza prima di ogni ordine.
+Il FT232RNL è una versione attuale della famiglia FT232R, nello stesso package SSOP-28 del FT232RL. È il componente più caro della scheda e la sua giacenza su JLCPCB a volte è bassa. L'autore lo tiene per scelta: controllare la giacenza prima di ogni ordine.
+
+Le due righe sono lo stesso chip, cambia solo la confezione. La versione in tubetto (TUBE) costa circa la metà (stima JLCPCB di dicembre 2026: circa 3,2 € contro circa 7 USD), ma di solito non è a magazzino: va preordinata (minimo 3 pezzi) e finisce nella libreria personale "My Parts" di JLCPCB, da cui la usa l'ordine PCBA. La versione in bobina (REEL) è più cara ma di solito disponibile subito: per usarla basta rimettere C5246810 nel campo LCSC di U1.
 
 ## Traslatore di livello
 
