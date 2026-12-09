@@ -32,12 +32,12 @@ Prices, stock and class change. **Examine them on jlcpcb.com before each order.*
 
 | Component | LCSC | Package | Class |
 |---|---|---|---|
-| **FTDI FT232RNL-TUBE (used)** | C6950348 | SSOP-28 | Extended |
-| FTDI FT232RNL-REEL | C5246810 | SSOP-28 | Extended |
+| **FTDI FT232RNL-REEL (used)** | C5246810 | SSOP-28 | Extended |
+| FTDI FT232RNL-TUBE | C6950348 | SSOP-28 | Extended |
 
 The FT232RNL is a current version of the FT232R family, in the same SSOP-28 package as the FT232RL. It is the most expensive component of the board and its stock at JLCPCB is sometimes low. The author keeps it by choice: examine the stock before each order.
 
-The two rows are the same chip in different packaging. The tube version (TUBE) costs about half (JLCPCB estimate of December 2026: approximately 3.2 EUR against approximately 7 USD), but it is usually not in stock: it must be pre-ordered (minimum 3 pieces) and goes into the personal JLCPCB "My Parts" library, from which the PCBA order uses it. The reel version (REEL) costs more but is usually available at once: to use it, put C5246810 back in the LCSC field of U1.
+The two rows are the same chip in different packaging. The reel version (REEL) is usually in stock. The tube version (TUBE) usually is not: it must be pre-ordered (minimum 3 pieces) and goes into the personal JLCPCB "My Parts" library, from which the PCBA order uses it. The pre-order price is only an estimate: in December 2026 it was approximately 3.0 EUR a piece, but the final quote was 6.47 EUR, more than the REEL (approximately 6.2 USD a piece from 10 pieces). For this reason the board uses the REEL.
 
 ## Level translator
 

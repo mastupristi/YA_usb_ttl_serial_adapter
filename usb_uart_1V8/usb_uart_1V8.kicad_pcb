@@ -9729,7 +9729,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part#" "C6950348"
+		(property "JLCPCB Part#" "C5246810"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9755,7 +9755,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C6950348"
+		(property "LCSC" "C5246810"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9768,7 +9768,7 @@
 				)
 			)
 		)
-		(property "Field6" "FT232RNL-TUBE"
+		(property "Field6" "FT232RNL-REEL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
